@@ -8,7 +8,7 @@ This project explores online retail transactions with Python. The notebook prepa
 
 ## Dataset
 
-The source is the [UCI Online Retail dataset](https://archive.ics.uci.edu/dataset/352/online-retail). It contains invoice numbers, product codes and descriptions, quantities, invoice dates, unit prices, customer IDs, and countries.
+The dataset used in this project is available on [Kaggle – Online Retail CSV](https://www.kaggle.com/datasets/fadouamounir/online-retail-csv). It contains invoice numbers, product codes and descriptions, quantities, invoice dates, unit prices, customer IDs, and countries.
 
 The raw and cleaned CSV files are not included in this repository because they are large. Download the original dataset from UCI and place `OnlineRetail.csv` in the `data/` folder before running the notebook. The notebook reads it with `encoding="cp1252"`.
 
